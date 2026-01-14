@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "words",
+  "info": {
+    "singularName": "word",
+    "pluralName": "words",
+    "displayName": "word"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Italy_word": {
+      "type": "string",
+      "required": true
+    },
+    "English_word": {
+      "type": "string",
+      "required": true
+    },
+    "Sinhala_word": {
+      "type": "string",
+      "required": true
+    },
+    "Image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "Audio": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "audios"
+      ]
+    },
+    "Category": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Bathroom",
+        "Room",
+        "Kitchen"
+      ]
+    }
+  }
+}
